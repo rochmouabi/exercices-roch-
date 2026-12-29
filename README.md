@@ -1,7 +1,5 @@
-Les exercices d'entraînement d'Albert Roch.
-
-Je m'appelle  Albert Roch
-
-j'habite Pointe-Noire
-
-Je veux apprendre GitHub avec des exercices 
+# exercices Roch-
+Bonjour, je m'appelle  Roch MOUABI.
+J'habite Pointe-Noire, au Congo.
+Je débute avec  GitHub et je fais mes premiers  exercices .
+Mon objectif  est d'apprendre  à  créer des. dépôts et à  suivre mes modifications.
