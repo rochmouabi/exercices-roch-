@@ -5,3 +5,8 @@ Les lignes rouges sont supprimés, les lignes vertes sont ajoutées.
 - Créer un dépôt
 - Modifier un fichier
 -  Retrouvez mes  commits dans l'historique 
+## Mes objectifs 
+- [X] Créer mon premier dépôt 
+- [X]  Faire une liste en Markdown
+- [ ] Créer  un deuxième dépôt 
+- [ ] Apprendre les branches 
